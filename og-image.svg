@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <title>Naufal Azhar Faruuq - Portofolio PPLG</title>
+  <rect width="1200" height="630" fill="#f7f3ec"/>
+  <g stroke="#e3dac9" stroke-width="1">
+    <path d="M120 0V630M320 0V630M520 0V630M720 0V630M920 0V630M1120 0V630"/>
+  </g>
+  <rect x="0" y="0" width="14" height="630" fill="#1b3ad4"/>
+  <text x="80" y="112" font-family="'Segoe UI', Arial, sans-serif" font-size="20" letter-spacing="6" fill="#6b6557">PORTOFOLIO - PPLG</text>
+
+  <text x="76" y="272" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#16150f">Naufal Azhar Faruuq</text>
+  <text x="80" y="336" font-family="'Segoe UI', Arial, sans-serif" font-size="30" fill="#3b3830">Siswa PPLG / Game &amp; Web Developer Pemula</text>
+
+  <text x="80" y="470" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-style="italic" fill="#1b3ad4">ide, game, bisa dimainkan</text>
+  <path d="M80 520H700" stroke="#b9b0a0"/>
+  <text x="80" y="566" font-family="'Segoe UI', Arial, sans-serif" font-size="20" fill="#6b6557">SMKN 2 Banjarmasin - Kalimantan Selatan</text>
+
+  <g>
+    <rect x="820" y="150" width="300" height="330" rx="8" fill="#fffdf9" stroke="#16150f" stroke-opacity="0.14"/>
+    <rect x="820" y="150" width="300" height="10" fill="#1b3ad4"/>
+    <text x="970" y="360" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="120" fill="#16150f">NA</text>
+    <text x="970" y="420" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="18" letter-spacing="8" fill="#6b6557">PPLG</text>
+  </g>
+</svg>

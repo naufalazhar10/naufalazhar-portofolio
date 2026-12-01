@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <title>Pratinjau desain Website Portofolio Pribadi</title>
+  <rect width="1200" height="750" fill="#f4efe5"/>
+  <g stroke="#e3dac9" stroke-width="1">
+    <path d="M100 0V750M300 0V750M500 0V750M700 0V750M900 0V750M1100 0V750"/>
+  </g>
+  <text x="80" y="86" font-family="'Segoe UI', Arial, sans-serif" font-size="19" letter-spacing="5" fill="#6b6557">01 / PORTOFOLIO</text>
+  <rect x="80" y="128" width="1040" height="546" rx="10" fill="#fffdf9" stroke="#16150f" stroke-opacity="0.14"/>
+  <path d="M80 186H1120" stroke="#e3dac9"/>
+  <circle cx="112" cy="157" r="6" fill="#ddd4c4"/>
+  <circle cx="134" cy="157" r="6" fill="#ddd4c4"/>
+  <circle cx="156" cy="157" r="6" fill="#ddd4c4"/>
+  <rect x="1006" y="145" width="90" height="24" rx="4" fill="#1b3ad4"/>
+  <text x="140" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="76" fill="#16150f">Ide.</text>
+  <text x="140" y="382" font-family="Georgia, 'Times New Roman', serif" font-size="76" fill="#16150f">Game.</text>
+  <text x="140" y="464" font-family="Georgia, 'Times New Roman', serif" font-size="72" font-style="italic" fill="#1b3ad4">Bisa dimainkan.</text>
+  <rect x="720" y="238" width="360" height="212" rx="6" fill="#1b3ad4"/>
+  <rect x="752" y="272" width="150" height="12" rx="2" fill="#ffffff" fill-opacity="0.95"/>
+  <rect x="752" y="302" width="240" height="8" rx="2" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="752" y="320" width="200" height="8" rx="2" fill="#ffffff" fill-opacity="0.55"/>
+  <rect x="752" y="366" width="120" height="36" rx="4" fill="#ffffff"/>
+  <text x="812" y="390" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#1b3ad4">Lihat</text>
+  <g fill="none" stroke="#b9b0a0">
+    <rect x="140" y="552" width="96" height="38" rx="4"/>
+    <rect x="248" y="552" width="86" height="38" rx="4"/>
+    <rect x="346" y="552" width="140" height="38" rx="4"/>
+  </g>
+  <g font-family="'Segoe UI', Arial, sans-serif" font-size="14" fill="#5d584d" text-anchor="middle">
+    <text x="188" y="576">HTML</text>
+    <text x="291" y="576">CSS</text>
+    <text x="416" y="576">JAVASCRIPT</text>
+  </g>
+  <path d="M720 496H1080" stroke="#e3dac9"/>
+</svg>
